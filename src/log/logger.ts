@@ -31,12 +31,12 @@ const logTable = (object: object): void => {
 };
 
 export {
-	logMessage,
-	logError,
-	logNetworkError,
 	logAPIError,
 	logDebug,
+	logError,
+	logMessage,
+	logNetworkError,
+	logTable,
 	logVerbose,
 	logWarning,
-	logTable,
 };

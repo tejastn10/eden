@@ -203,17 +203,17 @@ const DELETE = async ({
 };
 
 export {
-	saveToLocalStorage,
-	fetchDataFromLocalStorage,
 	clearDataFromLocalStorage,
 	clearLocalStorage,
-	getRequestConfig,
+	DELETE,
+	fetchDataFromLocalStorage,
 	// ? Requests
 	GET,
+	getRequestConfig,
+	PATCH,
 	POST,
 	PUT,
-	PATCH,
-	DELETE,
+	saveToLocalStorage,
 	// ? Types
 	URLVersions,
 };
