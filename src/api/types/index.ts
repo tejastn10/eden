@@ -32,13 +32,13 @@ type PatchRequest = PostRequest;
 type DeleteRequest = BaseRequest;
 
 export type {
-	FetchFromLocalStorage,
-	SaveToLocalStorage,
+	AnyValue,
 	BaseRequest,
+	DeleteRequest,
+	FetchFromLocalStorage,
 	GetRequest,
+	PatchRequest,
 	PostRequest,
 	PutRequest,
-	PatchRequest,
-	DeleteRequest,
-	AnyValue,
+	SaveToLocalStorage,
 };

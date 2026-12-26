@@ -22,4 +22,4 @@ const axiosRequestConfig: AxiosRequestConfig = {
 
 const AxiosInstance = axios.create(axiosRequestConfig);
 
-export { axiosRequestConfig, AxiosInstance };
+export { AxiosInstance, axiosRequestConfig };

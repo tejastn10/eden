@@ -40,4 +40,4 @@ enum ContentType {
 	TEXT_PLAIN = "text/plain",
 }
 
-export { Method, ResponseType, ResponseEncoding, ContentType };
+export { ContentType, Method, ResponseEncoding, ResponseType };
